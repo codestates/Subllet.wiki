@@ -1,9 +1,13 @@
 # Introduce Project 📽
 
+## Logo
+
+<이미지> 
+
 ## What service is it?
 
-### Subllet
-subscribe + wallet의 합성어로 넘쳐나는 구독 서비스를 지갑으로 돈을 관리하듯 관리할 수 있습니다. 
+### Subllet: subscribe + wallet의 합성어
+사용하는 구독 서비스를 지갑으로 돈을 관리하듯 한 곳에서 관리할 수 있습니다. 
 
 이런 기능이 가능합니다.
 
