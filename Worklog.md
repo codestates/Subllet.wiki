@@ -1,6 +1,6 @@
 |Name|Position|Github|
 |------|---|---|
-|김남훈(팀장)|Back-end|[김남훈](https://github.com/skagns211) |
+|김남훈(팀장)|Full-stack|[김남훈](https://github.com/skagns211) |
 |김종서|Back-end|[김종서](https://github.com/ionc635)|
 |김태형|Front-end|[김태형](https://github.com/kkangtaeng)|
 |허덕환|Front-end|[허덕환](https://github.com/Deokhwan-Heo)|
