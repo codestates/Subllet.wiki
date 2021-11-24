@@ -16,7 +16,7 @@
   - 📊 [DB schema](https://github.com/codestates/im33project02/wiki/DB-schema)
   - 👨‍🎨 [Prototype & UI Design](https://github.com/codestates/im33project02/wiki/Prototype-&-UI-Design)
   - 💻 Final App View
-  - 📨 [API](https://github.com/codestates/im33project02/wiki/API)
+  - 📨 [API](https://kim-jong-seo.gitbook.io/subllet/)
   - 🔜 [FlowChart](https://github.com/codestates/im33project02/wiki/FlowChart)
   - 🛠 [Stack](https://github.com/codestates/im33project02/wiki/stack)
 
