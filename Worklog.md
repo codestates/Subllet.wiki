@@ -1,11 +1,8 @@
-</div>
-</details>
-
 <details>
 <summary>김남훈</summary>
 <div markdown="1">      
 <br>
-<b>Role</b>: Team Member
+<b>Role</b>: Team Leader
 <br> 
 <br>
 <b>Position</b>: Full-Stack
