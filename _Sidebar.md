@@ -13,7 +13,7 @@
 
 기획 📈
   - 🤲 [Requirements](https://github.com/codestates/im33project02/wiki/Requirements)
-  - 📊 [DB schema](https://github.com/codestates/im33project02/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)
+  - 📊 [DB schema](https://github.com/codestates/im33project02/wiki/DB-schema)
   - 👨‍🎨 [Prototype & UI Design](https://github.com/codestates/im33project02/wiki/Prototype-&-UI-Design)
   - 💻 Final App View
   - 📨 [API](https://github.com/codestates/im33project02/wiki/API)
