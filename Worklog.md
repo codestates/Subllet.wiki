@@ -16,7 +16,7 @@
 <b>Role</b>: Team Leader
 <br> 
 <br>
-<b>Position</b>: Full-Stack
+<b>Position</b>: Full-stack
 <br>
 <br>
 <b>Stack</b>: JavaScript, React, React-Router-Dome, React-hooks,Styled Component, Axios, Node.js, Express.JS, Sequellize, MySql, JWT
