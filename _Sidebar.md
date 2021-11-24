@@ -1,6 +1,6 @@
 <br>
 
-[홈](https://github.com/codestates/OnWedding/wiki) 🏠
+[홈](https://github.com/codestates/im33project02/wiki) 🏠
 
 ---
 팀 🤝
