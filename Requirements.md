@@ -1,6 +1,6 @@
 ---
 
-### **🥴 Bare-minimum🥴**
+### **🥴 Bare-minimum 🥴**
 
 ### 1. 메인페이지
 
