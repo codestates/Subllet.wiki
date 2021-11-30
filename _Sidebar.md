@@ -6,8 +6,6 @@
 팀 🤝
   - ⌨️ [Worklog](https://github.com/codestates/im33project02/wiki/Worklog) 
   - 👨‍⚖️ [Team Rule](https://github.com/codestates/im33project02/wiki/Team-Rule)
-  - 📝 [To Do List](https://github.com/codestates/im33project02/wiki/To-Do-List)
-  - ❌ [Not To Do List](https://github.com/codestates/im33project02/wiki/Not-To-Do-List)
 
 ---
 
