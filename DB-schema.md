@@ -1,3 +1,3 @@
 [DB schema](https://dbdiagram.io/d/619c8eea02cf5d186b6385b4)
 <br>
-![스크린샷 2021-12-14 오전 12 07 05](https://user-images.githubusercontent.com/80724255/145841351-18fdd037-cf1a-4a7a-a2ee-8de694dc231d.png)
+<img width="896" alt="스크린샷 2021-12-16 오전 3 18 09" src="https://user-images.githubusercontent.com/80724255/146243061-c81d5bea-2fd1-4e7c-8ae1-adbd48d4b926.png">
