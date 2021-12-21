@@ -68,7 +68,7 @@
 <b>Position</b>: Back-end
 <br>
 <br>
-<b>Stack</b>: Node.js, Express, Jsonwebtoken, Sequelize, Mysql, AWS(EC2 ELB RDS S3 CloudFront Route53 )
+<b>Stack</b>: Node.js, Express, Jsonwebtoken, Sequelize, Mysql, AWS(EC2, ELB, RDS, S3, CloudFront, Route53)
 <br>
 <br>
 <b>Contributes:</b>
