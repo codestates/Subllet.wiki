@@ -45,36 +45,121 @@ Deploy: (AWS) <img src="https://img.shields.io/badge/S3-569A31?style=for-the-bad
 <b>Contributes:</b>
 <br>
 <br>
-<h3>1. 큰 틀에서의 기능 구현</h3>
+
+<details>
+<summary>Client</summary>
+<div markdown="1">    
+
 <ul>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-</ul>
-<br>
-<h3>2. 큰 틀에서의 기능 구현</h3>
+<details>
+<summary>React</summary>
+<div markdown="1">    
+<h3>React</h3>
 <ul>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-</ul>
-<br>
-<h3>3. 큰 틀에서의 기능 구현</h3>
-<ul>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
+<li>React 초기 개발 환경 셋팅</li>
+<li>Navigation Bar 작성</li>
+<li>Footer 작성</li>
+<li>Main Page 작성</li>
+<li>Login (JWT와 Cookie 활용)</li>
+<li>Logout</li>
 </ul>
 <br>
 </div>
 </details>
 
+<details>
+<summary>Redux</summary>
+<div markdown="1">    
+<ul>
+<li>리덕스 사용 로직 (Store, Reducer, Action) 셋팅</li>
+<li>Redux-Persist</li>
+</ul>
+<br>
+</div>
+</details>
+
+<details>
+<summary>Styled-Components</summary>
+<div markdown="1">    
+<ul>
+<li>반응형 웹페이지 구현</li>
+</ul>
+<br>
+</div>
+</details>
+
+</div>
+</details>
+
+<details>
+<summary>Server</summary>
+<div markdown="1">   
+<ul>
+
+<details>
+<summary>Node.js</summary>
+<div markdown="1">    
+<ul>
+<li>Express 기반 서버 초기 개발 환경 셋팅</li>
+<li>Router 분기</li>
+</ul>
+<br>
+</div>
+</details>
+<details>
+
+<summary>RDBS</summary>
+<div markdown="1">    
+<ul>
+<li>Sequelize ORM</li>
+<li>MySQL</li>
+<li>Schema 관계 설정</li>
+</ul>
+<br>
+</div>
+</details>
+<details>
+
+<summary>Authorization</summary>
+<div markdown="1">    
+<ul>
+<li>리덕스 사용 로직 (Store, Reducer, Action) 셋팅</li>
+<li>Redux-Persist</li>
+</ul>
+<br>
+</div>
+</details>
+
+</ul>
+</div>
+</details>
+
+<details>
+<summary>Deploy</summary>
+<div markdown="1">   
+<ul>
+<li>AWS (Amazone Web Service) 이용</li>
+<li>EC2 생성 및 RDS 연결</li>
+<li>도메인 구매 후 ACM 인증서 발급</li>
+<li>S3 정적 웹호스팅</li>
+<li>CloudFront 배포</li>
+<li>ELB (Elastic Load Balancer)</li>
+<li>Route 53을 통해 접속 도메인 Routing</li>
+<li>Deploy 과정을 정리한 [노션 1](https://www.notion.so/TR-7-AWS-Deploy-9f9b83bfef6a44209ea26b6e9abbfe34) / [노션 2](https://www.notion.so/TIL-59-AWS-Deploy-104091572e2b40e2b2422cbb76416c12)</li>
+</ul>
+<br>
+</div>
+</details>
+
+</ul>
+<hr>
+</div>
+</details>
+
+</div>
+</details>
+
+</ul>
 </div>
 </details>
 
