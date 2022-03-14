@@ -225,37 +225,60 @@ Deploy: (AWS) <img src="https://img.shields.io/badge/S3-569A31?style=for-the-bad
 <b>Position</b>: Front-end
 <br>
 <br>
-<b>Stack</b>: JavaScript, React, React-Router-Dome, React-hooks,Styled Component, Axios
+<b>Stack</b>: JavaScript, React, React-Router, React-hooks, Redux, Styled Component, Axios
 <br>
 <br>
 <b>Contributes:</b>
 <br>
-<br>
-<h3>1. 큰 틀에서의 기능 구현</h3>
+<h3>Common</h3>
 <ul>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
+<li>Client 초기 개발 환경 설계 및 구축</li>
+<li>Prototype 및 UI 디자인</li>
+<li>프로젝트 아이디어 기획</li>
+<li>모바일, 태블릿, 데스크탑 반응형 디자인 구현</li>
 </ul>
-<br>
-<h3>2. 큰 틀에서의 기능 구현</h3>
+<h3>Client</h3>
 <ul>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
+<details>
+<summary>랜딩 페이지</summary>
+<ul>
+<li>간단한 애니메이션 구현</li>
+<li>풀페이지 구현</li>
 </ul>
-<br>
-<h3>3. 큰 틀에서의 기능 구현</h3>
+</details>
+<details>
+<summary>모두보기 페이지</summary>
 <ul>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
-<li>세부 기능 구현</li>
+<li>해당 옵션에 맞는 구독 서비스 필터링 구현 (카테고리, 가격, 체험 유무)</li>
+</ul>
+</details>
+<details>
+<summary>서비스 상세 페이지</summary>
+<ul>
+<li>해당 가격 클릭시 해당 정보 렌더링</li>
+<li>스크랩 추가 / 삭제 기능 구현</li>
+<li>구독 추가 / 삭제 기능 구현</li>
+<li>댓글 추가 / 삭제 기능 구현</li>
+<li>화살표 버튼으로 다음 / 이전 게시물 이동 기능 구현</li>
+<li>비로그인시 로그인 요청 모달 구현</li>
+</ul>
+</details>
+<details>
+<summary>회원정보 수정 페이지</summary>
+<ul>
+<li>프로필 이미지 변경 / 삭제 기능 구현</li>
+<li>닉네임 수정 기능 구현</li>
+<li>비밀번호 수정 기능 구현</li>
+<li>닉네임, 비밀번호 유효성 / 중복 검사 기능 구현</li>
+</ul>
+</details>
+<details>
+<summary>회원 탈퇴 페이지</summary>
+<ul>
+<li>비밀번호 유효성 검사 기능 구현</li>
+<li>회원 탈퇴 기능 구현</li>
+</ul>
+</details>
 </ul>
 <br>
 </div>
